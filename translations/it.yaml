@@ -1,0 +1,9 @@
+configuration:
+  log_level:
+    name: Livello di log
+    description: Dettaglio del log dell'add-on.
+  password:
+    name: Password
+    description: Serve solo per l'accesso diretto sulla porta 8099. Dentro Home Assistant non viene chiesta.
+network:
+  8099/tcp: Accesso web diretto (facoltativo)

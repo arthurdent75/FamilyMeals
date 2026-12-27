@@ -1,0 +1,9 @@
+configuration:
+  log_level:
+    name: Log level
+    description: Amount of detail in the add-on log.
+  password:
+    name: Password
+    description: Needed only for direct access on port 8099. Not asked inside Home Assistant.
+network:
+  8099/tcp: Direct web access (optional)
