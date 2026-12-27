@@ -51,6 +51,8 @@ linked to, and can tap **I'm out** (✕ to cancel).
 
 ## Planning
 
+If your user is linked to a person, the recipe list starts filtered on you; pick another name or everyone at any time.
+
 - On a phone, hold a recipe briefly to drag it, or tap a recipe and then a box.
 - Tap an empty box to choose a recipe for it.
 - A box holds up to three recipes (starter, main, side): dropping onto a filled box adds to it.
