@@ -23,11 +23,27 @@ Then open `http://<host>:8099`.
 2. **Recipes → New recipe:** type a title and photos are suggested automatically, or take one with the camera. Add one ingredient per line (`name: quantity`).
 3. **Plan:** drag a recipe onto one person, or onto the meal title to give it to everyone.
 
+## Home Assistant users
+
+In the add-on, **Settings → People** lets a Home Assistant administrator link each person to a user
+(suggested when the names match; press **Save** to confirm). Each linked person has a **Own meals only**
+box: that user then sees and plans only their own column, without the **Shopping** and **Settings** pages
+(this can be set for administrators too, who keep **Settings**).
+Everyone else sees all columns. The shopping list always covers the whole family.
+
+The filter needs the sidebar panel: with the direct port and password everyone sees all columns,
+and people and links cannot be changed there.
+
+The add-on reads the user list through the Home Assistant API, a permission that gives it
+administrator access to Home Assistant.
+
 ## Planning
 
 - On a phone, hold a recipe briefly to drag it, or tap a recipe and then a box.
 - Tap an empty box to choose a recipe for it.
 - Tap a filled box to give the same recipe to other people, change it or remove it.
+- Someone not eating? Tap 🚫 on their box (**Meals** or **Plan**) to mark them away; tap again to undo. Their recipe is
+  kept but hidden, and left out of the shopping list. Users limited to their own meals can only mark themselves.
 - Mark favourites with the star in the recipe list. Favourites (★) are always listed first; the rest are sorted by when you last cooked them.
 
 ## Writing and printing recipes

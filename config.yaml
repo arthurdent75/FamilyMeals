@@ -1,6 +1,6 @@
 # La versione è aggiornata da publish.sh: non modificarla a mano.
 name: Family Meals
-version: "0.1"
+version: "0.2"
 slug: familymeals
 description: Family meal planner with recipes and shopping list
 url: https://github.com/arthurdent75/FamilyMeals
@@ -14,6 +14,10 @@ ingress: true
 ingress_port: 8099
 panel_icon: mdi:silverware-fork-knife
 panel_title: Family Meals
+# visibile anche agli utenti non amministratori
+panel_admin: false
+# serve a leggere gli utenti di Home Assistant da abbinare alle persone
+homeassistant_api: true
 # porta chiusa di default: l'accesso diretto richiede anche la password
 ports:
   8099/tcp: null
