@@ -60,7 +60,8 @@ If your user is linked to a person, the recipe list starts filtered on you; pick
 - Open pages update by themselves within a few seconds when someone else makes a change.
 - Someone not eating? Tap 🚫 on their box (**Meals** or **Plan**) to mark them away; tap again to undo. Their recipe is
   kept but hidden, and left out of the shopping list. Users limited to their own meals can only mark themselves.
-- Mark favourites with the star in the recipe list. Favourites (★) are always listed first; the rest are sorted by when you last cooked them.
+- Mark favourites with the star in the recipe list. Favourites (★) are always listed first. In **Plan**, recipes never used come first, then those not used for
+  the longest time (future meals count too); the **Recipes** page lists the last cooked first.
 
 ## Writing and printing recipes
 
