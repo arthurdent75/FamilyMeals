@@ -1,6 +1,6 @@
 # La versione è aggiornata da publish.sh: non modificarla a mano.
 name: Family Meals
-version: "0.3"
+version: "0.4"
 slug: familymeals
 description: Family meal planner with recipes and shopping list
 url: https://github.com/arthurdent75/FamilyMeals
@@ -23,6 +23,8 @@ ports:
   8099/tcp: null
 map:
   - app_config:rw
+  # serve a copiare in www la card delle dashboard
+  - homeassistant_config:rw
 backup: hot
 options:
   log_level: info

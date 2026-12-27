@@ -37,6 +37,18 @@ and people and links cannot be changed there.
 The add-on reads the user list through the Home Assistant API, a permission that gives it
 administrator access to Home Assistant.
 
+## Dashboard card
+
+The add-on installs a **Family Meals** card for your Home Assistant dashboards (Home Assistant 2026.12 or later).
+Edit a dashboard, **Add card**, search for *Family Meals*. Each user sees the next 5 meals of the person they are
+linked to, and can tap **I'm out** (✕ to cancel).
+
+- **Show in sidebar** must be enabled for the add-on, or non-administrators cannot use the card.
+- If the card is not in the list, restart Home Assistant once and reload the browser. With dashboards in YAML
+  mode add the resource yourself: `/local/familymeals-card.js`, type *module*.
+- To do this the add-on can write to your Home Assistant configuration folder (it only writes
+  `www/familymeals-card.js`). Uninstalling leaves that file and the dashboard resource: remove them by hand.
+
 ## Planning
 
 - On a phone, hold a recipe briefly to drag it, or tap a recipe and then a box.
