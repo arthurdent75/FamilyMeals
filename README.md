@@ -41,7 +41,9 @@ administrator access to Home Assistant.
 
 - On a phone, hold a recipe briefly to drag it, or tap a recipe and then a box.
 - Tap an empty box to choose a recipe for it.
-- Tap a filled box to give the same recipe to other people, change it or remove it.
+- A box holds up to three recipes (starter, main, side): dropping onto a filled box adds to it.
+- Tap a filled box to add another recipe, give one to other people, change it or remove it.
+- Open pages update by themselves within a few seconds when someone else makes a change.
 - Someone not eating? Tap 🚫 on their box (**Meals** or **Plan**) to mark them away; tap again to undo. Their recipe is
   kept but hidden, and left out of the shopping list. Users limited to their own meals can only mark themselves.
 - Mark favourites with the star in the recipe list. Favourites (★) are always listed first; the rest are sorted by when you last cooked them.
