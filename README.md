@@ -55,7 +55,8 @@ If your user is linked to a person, the recipe list starts filtered on you; pick
 
 - On a phone, tap a box (or the meal title, for everyone), choose who it is for and tap a recipe.
   Each recipe shows when it was last used.
-- On a computer, drag a recipe onto a box, or tap a recipe and then a box.
+- On a computer, drag a recipe onto a box, or tap a recipe and then a box. When you pick an empty box first, the
+  recipe list shows that person's recipes until you choose one.
 - A box holds up to three recipes (starter, main, side): dropping onto a filled box adds to it.
 - Tap a filled box to add another recipe, give one to other people, change it or remove it.
 - Open pages update by themselves within a few seconds when someone else makes a change.
