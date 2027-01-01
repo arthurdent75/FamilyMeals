@@ -1,6 +1,6 @@
 # La versione è aggiornata da publish.sh: non modificarla a mano.
 name: Family Meals
-version: "0.8"
+version: "0.9"
 slug: familymeals
 description: Family meal planner with recipes and shopping list
 url: https://github.com/arthurdent75/FamilyMeals
